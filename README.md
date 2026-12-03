@@ -1,2 +1,0 @@
-# KJ.-AI
-KJ AI
